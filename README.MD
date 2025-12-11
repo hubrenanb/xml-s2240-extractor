@@ -1,5 +1,6 @@
 🚀 Propósito
-Mensalmente, os XMLs do evento S-2240 eram compartilhados com os clientes para envio ao portal eSocial. Devido à ausência de certas informações, era necessário abrir os arquivos um por um, tornando o processo moroso quando em grande volume.
+
+Mensalmente, os XMLs do evento S-2240 eram compartilhados com os clientes para envio ao portal eSocial. Devido a ausência de certas informações, era necessário abrir os arquivos um por um, tornando o processo moroso quando em grande volume.
 
 Solução: Esta aplicação resgata automaticamente os dados mais relevantes, como:
 
