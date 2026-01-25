@@ -3,7 +3,7 @@ import xml.etree.ElementTree as ET
 import pandas as pd
 
 # Caminho da pasta com os XMLs
-pasta_xml = r"C:\Users\renan.oliveira.GRUPOMAST\OneDrive - Grupo Mast\Área de Trabalho\XML_S2240"
+pasta_xml = // #"inserir diretório da pasta"
 
 # Lista para armazenar os dados
 dados = []
